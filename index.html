@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Conversor de Monedas - ExchangeRate API</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+    <h1>Conversor de USD a otras monedas</h1>
+    <p>Esta herramienta utiliza <strong>ExchangeRate-API</strong> para convertir dólares estadounidenses (USD) a Guaraníes, Pesos Argentinos y Reales.</p>
+
+    <div class="container">
+        <label for="monto">Monto en USD:</label>
+        <input type="number" id="monto" placeholder="Ingrese el monto en dólares">
+
+        <button onclick="convertir()">Convertir</button>
+
+        <div id="resultados"></div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
